@@ -1,0 +1,22 @@
+:root { --ink:#1d2433; --soft:#566074; --line:#d9dee7; --paper:#fbfcfd; --accent:#1f5f8b; --fill:#fff3c4; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:17px/1.65 "Segoe UI",system-ui,-apple-system,sans-serif; }
+.wrap { max-width:720px; margin:0 auto; padding:0 20px; }
+header { border-bottom:1px solid var(--line); }
+header .wrap { display:flex; flex-wrap:wrap; gap:6px 24px; align-items:center; justify-content:space-between; padding-top:16px; padding-bottom:16px; }
+header strong a { color:var(--ink); text-decoration:none; }
+nav { display:flex; flex-wrap:wrap; gap:4px 18px; }
+a { color:var(--accent); }
+a:focus-visible { outline:3px solid var(--accent); outline-offset:3px; }
+nav a[aria-current] { color:var(--ink); font-weight:600; text-decoration:none; }
+main.wrap { padding-top:40px; padding-bottom:56px; }
+h1 { font-size:clamp(1.8rem,5vw,2.4rem); line-height:1.2; margin:0 0 12px; text-wrap:balance; }
+h2 { font-size:1.25rem; line-height:1.3; margin:36px 0 8px; }
+p,ul,ol { margin:0 0 14px; } li { margin-bottom:6px; }
+.lead { font-size:1.15rem; color:var(--soft); }
+mark { background:var(--fill); padding:0 4px; }
+/* The image has wide clear space built in; this only lines the words up with the text. */
+.yt { display:inline-block; margin:-14px 0 -20px -41px; }
+.yt img { display:block; }
+footer { border-top:1px solid var(--line); color:var(--soft); font-size:.92rem; }
+footer .wrap { padding-top:22px; padding-bottom:32px; }
